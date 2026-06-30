@@ -4,6 +4,7 @@ import 'package:xo_c19/board_screen.dart';
 import 'package:xo_c19/home_screen.dart';
 
 void main() {
+  print("Test git");
   runApp(const MyApp());
 }
 
